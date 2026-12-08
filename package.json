@@ -1,0 +1,22 @@
+{
+  "name": "cw06-react-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "homepage": "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY",
+  "dependencies": {
+    "@testing-library/react": "12.1.5",
+    "bootstrap": "3.4.1",
+    "react": "16.14.0",
+    "react-bootstrap": "0.32.4",
+    "react-dom": "16.14.0",
+    "react-scripts": "5.0.1"
+  },
+  "devDependencies": { "gh-pages": "^6.3.0" },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  }
+}
