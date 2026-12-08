@@ -1,10 +1,17 @@
- React assignment
+# CW-06 React Assignment
 
-1. Install Node.js if needed, open a terminal in this folder, and run `npm install` then `npm start`.
-2. Replace `YOUR-USERNAME` and `YOUR-REPOSITORY` in `package.json` with your public GitHub account and repository.
-3. Create an empty public repository at github.com/new. In this folder run `git init`, `git add .`, `git commit -m "Complete CW-06 React assignment"`, `git branch -M main`, `git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git`, and `git push -u origin main`.
-4. Run `npm run deploy`. In the repository Settings → Pages, choose Deploy from a branch, `gh-pages`, `/(root)`, then Save. Wait for deployment and open the URL.
-5. Upload the live URL, `src/` files, and `REFLECTIONS.md` to the i-College CW folder before the deadline.
+A beginner friendly React app demonstrating class components, component state, props, list rendering, and combined search and type filtering.
 
+## Run locally
 
-Before submitting, confirm the counter increments, search works together with Fruit/Vegetables/All, and the live page loads. Update the reflection
+Install dependencies with `npm install`, then start the app with `npm start`.
+
+## GitHub Pages
+
+The project homepage is configured for `https://joshjones552.github.io/cw6`. Deploy with `npm run deploy`, then enable GitHub Pages in repository Settings → Pages using the `gh-pages` branch and `/(root)` folder.
+
+## Included work
+
+- `src/HelloWorld.jsx`, `src/Counter.jsx`, `src/List.jsx`, and `src/FilteredList.jsx`
+- `src/App.js` and `src/App.css`
+- Five assignment reflection drafts in `REFLECTIONS.md`

@@ -2,7 +2,7 @@
   "name": "cw06-react-assignment",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY",
+  "homepage": "https://joshjones552.github.io/cw6",
   "dependencies": {
     "@testing-library/react": "12.1.5",
     "bootstrap": "3.4.1",
@@ -11,12 +11,26 @@
     "react-dom": "16.14.0",
     "react-scripts": "5.0.1"
   },
-  "devDependencies": { "gh-pages": "^6.3.0" },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
   }
 }
